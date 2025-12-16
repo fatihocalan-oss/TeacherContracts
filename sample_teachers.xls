@@ -1,0 +1,129 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000" ss:Bold="1"/>
+   <Interior ss:Color="#D3D3D3" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s63">
+   <NumberFormat ss:Format="dd.mm.yyyy"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Öğretmenler">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="16" x:FullColumns="1" x:FullRows="1" ss:DefaultRowHeight="15">
+   <Column ss:AutoFitWidth="0" ss:Width="120"/>
+   <Column ss:AutoFitWidth="0" ss:Width="120"/>
+   <Column ss:AutoFitWidth="0" ss:Width="80"/>
+   <Column ss:AutoFitWidth="0" ss:Width="150"/>
+   <Row ss:AutoFitHeight="0" ss:Height="18">
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Ad Soyad</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Branş</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Okul</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Sözleşme Bitiş Tarihi</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Ayşe Yılmaz</Data></Cell>
+    <Cell><Data ss:Type="String">Okul Öncesi</Data></Cell>
+    <Cell><Data ss:Type="String">Anasınıfı</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2025-06-15T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Fatma Demir</Data></Cell>
+    <Cell><Data ss:Type="String">Okul Öncesi</Data></Cell>
+    <Cell><Data ss:Type="String">Anasınıfı</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2025-09-01T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Zeynep Kaya</Data></Cell>
+    <Cell><Data ss:Type="String">Okul Öncesi</Data></Cell>
+    <Cell><Data ss:Type="String">Anasınıfı</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2025-12-31T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Elif Şahin</Data></Cell>
+    <Cell><Data ss:Type="String">Okul Öncesi</Data></Cell>
+    <Cell><Data ss:Type="String">Anasınıfı</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2026-03-15T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Merve Çelik</Data></Cell>
+    <Cell><Data ss:Type="String">Okul Öncesi</Data></Cell>
+    <Cell><Data ss:Type="String">Anasınıfı</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2026-06-30T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Mehmet Arslan</Data></Cell>
+    <Cell><Data ss:Type="String">Sınıf Öğretmeni</Data></Cell>
+    <Cell><Data ss:Type="String">İlkokul</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2025-07-20T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Ali Öztürk</Data></Cell>
+    <Cell><Data ss:Type="String">Sınıf Öğretmeni</Data></Cell>
+    <Cell><Data ss:Type="String">İlkokul</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2025-10-10T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Ahmet Yıldız</Data></Cell>
+    <Cell><Data ss:Type="String">Beden Eğitimi</Data></Cell>
+    <Cell><Data ss:Type="String">İlkokul</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2026-01-15T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Mustafa Aydın</Data></Cell>
+    <Cell><Data ss:Type="String">Müzik</Data></Cell>
+    <Cell><Data ss:Type="String">İlkokul</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2026-04-01T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Hasan Koç</Data></Cell>
+    <Cell><Data ss:Type="String">İngilizce</Data></Cell>
+    <Cell><Data ss:Type="String">İlkokul</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2026-07-15T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Emre Yılmaz</Data></Cell>
+    <Cell><Data ss:Type="String">Matematik</Data></Cell>
+    <Cell><Data ss:Type="String">Ortaokul</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2025-08-25T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Can Özdemir</Data></Cell>
+    <Cell><Data ss:Type="String">Fen Bilgisi</Data></Cell>
+    <Cell><Data ss:Type="String">Ortaokul</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2025-11-05T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Burak Şen</Data></Cell>
+    <Cell><Data ss:Type="String">Türkçe</Data></Cell>
+    <Cell><Data ss:Type="String">Ortaokul</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2026-02-20T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Serkan Akar</Data></Cell>
+    <Cell><Data ss:Type="String">Sosyal Bilgiler</Data></Cell>
+    <Cell><Data ss:Type="String">Ortaokul</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2026-05-10T00:00:00.000</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">Oğuz Tekin</Data></Cell>
+    <Cell><Data ss:Type="String">İngilizce</Data></Cell>
+    <Cell><Data ss:Type="String">Ortaokul</Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="DateTime">2026-08-30T00:00:00.000</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+</Workbook>
